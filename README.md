@@ -9,17 +9,15 @@
 
 ### A little about me
 
-I'm **Qiang Cao**, interested in **bioinformatics, AI, and its applications**. I'm learning **R, Python, and Shell**, experimenting with AI tools, and exploring how to put them to practical use. I share learning notes and projects along the way.
+I'm **Qiang Cao**, a bioinformatics engineer. I use multi-omics sequencing data to study gene regulation, and single-cell and spatial transcriptomics to understand how cell states vary across tissues. I work with R, Python and Shell.
 
-<p>
-  <img src="assets/learning.svg" width="360" alt="Currently learning: R, Python, Shell" />
-</p>
+[Personal website](https://nihaonewworld.github.io/) · [Publications](https://nihaonewworld.github.io/#publications) · [ORCID](https://orcid.org/0000-0001-9547-9138)
 
-### On my desk
+### Selected projects
 
-**Biology Knowledge Base** · In preparation<br />
-A growing collection of biology and bioinformatics notes, computational workflows, and public-data analysis examples.
+- **[Biology Knowledge Base](https://github.com/nihaonewworld/biology-knowledge-base)** is where I keep my biology notes, sequencing workflows and analyses of public datasets. The [analysis notebooks](https://github.com/nihaonewworld/biology-knowledge-base/tree/main/06_Analyses) include worked examples with figures.
+- **[PEA-m5C-2.0](https://github.com/nihaonewworld/PEA-m5C-2.0)** is a Java tool for predicting 5-methylcytosine (m⁵C) sites in plant RNA from sequence and secondary structure.
 
----
+### Currently learning
 
-<p align="center"><sub>Learning slowly. Staying curious.</sub></p>
+I'm exploring how machine learning models predict protein structure and how single-cell data can help predict a cell's response to perturbation.

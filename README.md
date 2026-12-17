@@ -1,10 +1,13 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/lakeside-trio-night.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/lakeside-trio.png">
-  <img src="./assets/lakeside-trio.png" width="100%" alt="Shao Siming, a girl in a blue whale hoodie, and Uesugi Erii sitting together by the lake">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/trio-midnight.png">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/trio-dawn.png">
+  <img src="./assets/trio-dawn.png" width="100%" alt="Shao Siming, Whale-chan, and Uesugi Erii sitting together by the lake">
 </picture>
 
-<h2 align="center">Hello, new world. <br><sub>你好，新世界。</sub></h2>
+<p align="center">
+  <img src="./assets/greeting.svg" width="100%" alt="Hello, new world." /><br />
+  <sub>你好，新世界。</sub>
+</p>
 
 Hi, I'm **Qiang Cao**. I write code to make sense of biology.
 
@@ -18,7 +21,13 @@ I like the quiet shots in anime where all you hear is grass rustling in the wind
   <a href="https://nihaonewworld.github.io/">Personal website</a>
 </p>
 
-[![My little ocean — GitHub contribution calendar with a girl in a whale hoodie](./assets/whale-calendar.svg)](https://github.com/nihaonewworld?tab=overview#js-contribution-activity)
+[![My little ocean — GitHub contribution calendar with Whale-chan enjoying a bowl of rice](./assets/whale-calendar.svg)](https://github.com/nihaonewworld?tab=overview#js-contribution-activity)
+
+<details>
+  <summary>GitHub stats</summary>
+
+  <img src="./assets/stats.svg" width="100%" alt="GitHub contributions, active days, longest streak and best day for the calendar above" />
+</details>
 
 <details>
   <summary>🦆 A little note from Erii…</summary>
@@ -31,3 +40,5 @@ I like the quiet shots in anime where all you hear is grass rustling in the wind
     Let’s bring the little yellow duck along.</em>
   </p>
 </details>
+
+<sub>Character reference · <a href="https://github.com/Neko3000/deepseek-whalechan">DeepSeek Whale-chan</a></sub>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="146" viewBox="0 0 960 146" role="img" aria-labelledby="caption">
+<title id="caption">GitHub stats · {{range}}</title>
+<style>
+text{font:16px 'DejaVu Sans',sans-serif;fill:#384d73;text-anchor:middle}
+.value{font:bold 34px Georgia,serif}.date{font-size:13px}
+.blue{fill:#e6f3ff}.purple{fill:#eeebff}.pink{fill:#fceaf1}.lake{fill:#e2f5f5}
+@media(prefers-color-scheme:dark){
+text{fill:#e9eaff}.blue{fill:#1d3356}.purple{fill:#302c58}.pink{fill:#432b4e}.lake{fill:#1c3b4b}
+}
+</style>
+{{cards}}
+<text class="date" x="480" y="136">{{range}}</text>
+</svg>

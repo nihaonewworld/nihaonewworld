@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 84" width="960" height="84" role="img" aria-labelledby="hello">
+<title id="hello">Hello, new world.</title>
+<style>
+text{fill:#44547b;font:600 28px "DejaVu Sans Mono",monospace}
+.cursor{fill:#8970bc;opacity:0}
+@media (prefers-color-scheme:dark){text{fill:#dce4ff}.cursor{fill:#9fcafa}}
+@media (prefers-reduced-motion:no-preference){
+.reveal{animation:type 10s steps(17,end) infinite}
+.cursor{animation:type 10s steps(17,end) infinite,blink 1s step-end infinite}
+.duck{animation:bob 4.8s ease-in-out infinite}
+.leaf{animation:drift 7s ease-in-out infinite}
+.rings{animation:ripple 4.8s ease-out infinite}
+}
+@keyframes type{0%{transform:translateX(-306px)}26%,86%{transform:translateX(0)}100%{transform:translateX(-306px)}}
+@keyframes blink{0%{opacity:1}55%{opacity:0}}
+@keyframes bob{0%,100%{transform:translateY(1px) rotate(-3deg)}50%{transform:translateY(-3px) rotate(4deg)}}
+@keyframes ripple{0%{opacity:.85;transform:scale(.76)}100%{opacity:0;transform:scale(1.25)}}
+@keyframes drift{0%,100%{transform:translate(-4px,2px) rotate(-8deg)}50%{transform:translate(8px,-5px) rotate(12deg)}}
+</style>
+<defs>
+<clipPath id="line"><rect class="reveal" x="327" y="15" width="306" height="51"/></clipPath>
+<linearGradient id="water"><stop stop-color="#91caf4" stop-opacity="0"/><stop offset=".5" stop-color="#98b4ee"/><stop offset="1" stop-color="#91caf4" stop-opacity="0"/></linearGradient>
+<linearGradient id="lemon" x2="0" y2="1"><stop stop-color="#fff5ac"/><stop offset="1" stop-color="#ffbf53"/></linearGradient>
+</defs>
+<text x="327" y="53" textLength="306" lengthAdjust="spacingAndGlyphs" clip-path="url(#line)">Hello, new world.</text>
+<rect class="cursor" x="634" y="28" width="2" height="30"/>
+<g stroke="url(#water)" fill="none" stroke-width="2">
+<path d="M36 69Q126 63 212 69T345 69M94 76Q139 73 248 76M615 69Q680 65 771 69T924 69M712 77Q781 73 891 77"/>
+</g>
+<g transform="translate(220 58)">
+<g class="leaf">
+<path d="M-35-22Q3-26 15 1Q-17 9-35-22" fill="#89bfad" stroke="#609993"/>
+<path d="M-27-18Q-1-9 19 5" stroke="#e5fbd4" stroke-width="2" fill="none"/>
+<path d="M19-17Q25-30 44-30Q40-15 19-17" fill="#b5cb83"/>
+</g>
+</g>
+<g transform="translate(741 66)">
+<ellipse class="rings" rx="49" ry="5" stroke="#93bced" fill="none" opacity=".6"/>
+<g class="duck">
+<path d="M-24-12C-44-42-2-53 0-27Q1-21-3-18Q17-10 24-22Q30 2 0 2Q-23 3-24-12Z" fill="url(#lemon)" stroke="#d29151" stroke-width="1.6"/>
+<path d="M-28-26L-39-23Q-35-17-25-20" fill="#f59655" stroke="#d08351"/>
+<circle cx="-18" cy="-29" r="2.8" fill="#483e54"/><circle cx="-19" cy="-30" r=".9" fill="white"/>
+<ellipse cx="-15" cy="-23" rx="4" ry="2" fill="#ffad86"/>
+<path d="M-5-10Q6-18 14-10Q1 1-5-10" fill="#ffe590" stroke="#e6ae5d"/>
+</g>
+</g>
+</svg>

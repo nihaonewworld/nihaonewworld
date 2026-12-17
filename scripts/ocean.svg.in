@@ -1,51 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 212" width="960" height="212" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 226" width="960" height="226" role="img" aria-labelledby="title">
 <title id="title">My little ocean · GitHub contributions · {{summary}}</title>
 <style>
-text{font:13px 'DejaVu Sans',sans-serif;fill:#415a83}
-.sky{fill:#f4f6ff}.wave{fill:#c8defb}.l0{fill:#dfe7fa}.l1{fill:#82c1dc}.l2{fill:#509dce}.l3{fill:#6379cf}.l4{fill:#8055bb}
+text{font:13px 'DejaVu Sans',sans-serif;fill:#374467}
+.stars{display:none}
+.tint{fill:#fff9fc;fill-opacity:.12}
+.l0{fill:#8295cd;fill-opacity:.26;stroke:#fff;stroke-opacity:.6}
+.l1{fill:#4195b6}.l2{fill:#4278b6}.l3{fill:#6963ba}.l4{fill:#9348a6}
 @media(prefers-color-scheme:dark){
-text{fill:#cdddfa}.sky{fill:#151e41}.wave{fill:#374987}.l0{fill:#2c3965}.l1{fill:#5ba3cb}.l2{fill:#85ceef}.l3{fill:#ac9afa}.l4{fill:#ffbadc}
+text{fill:#f6f2ff}.stars{display:inline}.tint{fill:url(#twilight);fill-opacity:1}
+.l0{fill:#b3c5ff;fill-opacity:.15;stroke-opacity:.13}
+.l1{fill:#77cfeb}.l2{fill:#88b1ff}.l3{fill:#d7aeff}.l4{fill:#ffabbf}
 }
-@media(prefers-reduced-motion:no-preference){
-.bob{animation:bob 4s ease-in-out infinite}.bubble{animation:rise 5s ease-in-out infinite}
-}
-@keyframes bob{50%{transform:translateY(-5px)}}
-@keyframes rise{0%{opacity:0}40%{opacity:1}100%{transform:translateY(-30px);opacity:0}}
 </style>
 <defs>
-<linearGradient id="hood" x2="0" y2="1"><stop stop-color="#b3e6ff"/><stop offset="1" stop-color="#7490e4"/></linearGradient>
-<clipPath id="card"><rect width="960" height="212" rx="18"/></clipPath>
-</defs>
-<g clip-path="url(#card)">
-<rect class="sky" width="960" height="212"/>
-<path class="wave" opacity=".53" d="M0 194Q96 175 186 194T400 193T620 192T808 181T960 161V212H0Z"/>
-<text x="26" y="31" style="font:bold 20px Georgia,serif">My little ocean</text>
-<text x="768" y="30" text-anchor="end">{{summary}}</text>
+<linearGradient id="twilight" x2="0" y2="1">
+<stop stop-color="#0d1642" stop-opacity=".94"/>
+<stop offset=".72" stop-color="#25265e" stop-opacity=".82"/>
+<stop offset="1" stop-color="#263f91" stop-opacity=".54"/>
+</linearGradient>
+<path id="spark" d="M0-4Q0 0 3 0Q0 0 0 4Q0 0-3 0Q0 0 0-4"/>
+<clipPath id="frame"><rect width="960" height="226" rx="16"/></clipPath></defs>
+<g clip-path="url(#frame)">
+<image width="960" height="226" preserveAspectRatio="none" xlink:href="data:image/png;base64,{{lake}}"/>
+<rect class="tint" width="960" height="226"/>
+<g class="stars" fill="#fff3de" opacity=".85">
+<use xlink:href="#spark" x="218" y="27"/><use xlink:href="#spark" x="380" y="17"/>
+<use xlink:href="#spark" x="762" y="49"/><use xlink:href="#spark" x="929" y="25"/>
+<circle cx="264" cy="14" r="1"/><circle cx="321" cy="35" r="1.3"/>
+<circle cx="375" cy="26" r="1"/><circle cx="742" cy="11" r="1.2"/>
+<circle cx="909" cy="14" r="1"/><circle cx="192" cy="18" r="1.2"/>
+</g>
+<text x="24" y="33" style="font:italic bold 22px Georgia,serif">My little ocean</text>
+<text x="735" y="32" text-anchor="end">{{summary}}</text>
 {{grid}}
-<g transform="translate(862 106)">
-<g class="bob" stroke="#5069ae" stroke-width="2" stroke-linejoin="round">
-<!-- Whale tail and jacket -->
-<path fill="url(#hood)" d="M10 49Q58 69 58 26Q35 28 38 4Q54 3 62 16Q70 0 91 5Q85 27 66 27Q74 80 15 78Z"/>
-<path fill="url(#hood)" d="M-25 28Q-51 52-43 82H36Q42 46 23 26Z"/>
-<ellipse cy="68" rx="23" ry="28" fill="#fff"/>
-<!-- Hood, fins and spout -->
-<path fill="#a1dcff" d="M0-51Q-8-81-21-68Q-23-64-16-64Q-8-65 0-51M1-51Q3-88 15-79Q20-74 12-71Q5-70 1-51"/>
-<rect x="-55" y="-56" width="110" height="99" rx="47" fill="url(#hood)"/>
-<path fill="#91bbf7" d="M-51-20Q-89 12-52 2M51-20Q89 12 52 2"/>
-<g fill="#253768" stroke="none"><circle cx="-30" cy="-34" r="4"/><circle cx="30" cy="-34" r="4"/></g>
-<rect x="-47" y="-28" width="94" height="72" rx="35" fill="white"/>
-<rect x="-40" y="-21" width="80" height="61" rx="29" fill="#fff1e3"/>
-<path fill="#badbff" d="M-40 14Q-49-25-5-23Q43-26 40 17L29-1L24 5L13-9L12 4Q-3 3-8-10L-12 4L-20-5L-30 5L-31-2Z"/>
-<g fill="#334278" stroke="none">
-<ellipse cx="-18" cy="14" rx="5" ry="7"/><ellipse cx="18" cy="14" rx="5" ry="7"/>
-<circle cx="-19" cy="11" r="2" fill="white"/><circle cx="17" cy="11" r="2" fill="white"/>
-<ellipse cx="-28" cy="22" rx="6" ry="3" fill="#ffb6b7"/><ellipse cx="28" cy="22" rx="6" ry="3" fill="#ffb6b7"/>
+<g transform="translate(850 204)">
+<ellipse rx="72" ry="6" fill="#504580" opacity=".22"/>
+<image x="-100" y="-195" width="200" height="200" xlink:href="data:image/png;base64,{{whale-rice}}"/>
 </g>
-<path d="M-5 23Q0 30 5 23" fill="none" stroke-linecap="round"/>
-<ellipse cx="-33" cy="59" rx="13" ry="10" fill="#ffebdd"/><ellipse cx="33" cy="59" rx="13" ry="10" fill="#ffebdd"/>
 </g>
-<g class="bubble" stroke="#7cbfe8" stroke-width="2" fill="none"><circle cx="-68" cy="42" r="6"/><circle cx="-78" cy="26" r="3"/><circle cx="70" cy="-34" r="5"/></g>
-</g>
-<path class="wave" d="M0 205Q160 185 295 203T620 198Q725 196 796 173T923 175T987 169V215H0Z"/>
-<path d="M787 177Q819 160 844 170M870 183Q902 172 924 183" stroke="#fff" stroke-linecap="round" stroke-width="3" fill="none" opacity=".8"/>
-</g></svg>
+</svg>

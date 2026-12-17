@@ -21,7 +21,7 @@ I like the quiet shots in anime where all you hear is grass rustling in the wind
   <a href="https://nihaonewworld.github.io/">Personal website</a>
 </p>
 
-[![My little ocean — GitHub contribution calendar with Whale-chan enjoying a bowl of rice](./assets/whale-calendar.svg)](https://github.com/nihaonewworld?tab=overview#js-contribution-activity)
+[![My little ocean — GitHub contribution calendar with Whale-chan hugging a star pillow and napping on a cloud](./assets/whale-calendar.svg)](https://github.com/nihaonewworld?tab=overview#js-contribution-activity)
 
 <details>
   <summary>GitHub stats</summary>

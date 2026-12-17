@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 226" width="960" height="226" role="img" aria-labelledby="title">
-<title id="title">My little ocean · GitHub contributions · {{summary}}</title>
+<title id="title">A sea of clouds · GitHub contributions · {{summary}}</title>
 <style>
 text{font:13px 'DejaVu Sans',sans-serif;fill:#374467}
 .stars{display:none}
@@ -21,7 +21,7 @@ text{fill:#f6f2ff}.stars{display:inline}.tint{fill:url(#twilight);fill-opacity:1
 <path id="spark" d="M0-4Q0 0 3 0Q0 0 0 4Q0 0-3 0Q0 0 0-4"/>
 <clipPath id="frame"><rect width="960" height="226" rx="16"/></clipPath></defs>
 <g clip-path="url(#frame)">
-<image width="960" height="226" preserveAspectRatio="none" xlink:href="data:image/png;base64,{{lake}}"/>
+<image width="960" height="226" preserveAspectRatio="none" xlink:href="data:image/png;base64,{{clouds}}"/>
 <rect class="tint" width="960" height="226"/>
 <g class="stars" fill="#fff3de" opacity=".85">
 <use xlink:href="#spark" x="218" y="27"/><use xlink:href="#spark" x="380" y="17"/>
@@ -30,12 +30,11 @@ text{fill:#f6f2ff}.stars{display:inline}.tint{fill:url(#twilight);fill-opacity:1
 <circle cx="375" cy="26" r="1"/><circle cx="742" cy="11" r="1.2"/>
 <circle cx="909" cy="14" r="1"/><circle cx="192" cy="18" r="1.2"/>
 </g>
-<text x="24" y="33" style="font:italic bold 22px Georgia,serif">My little ocean</text>
+<text x="24" y="33" style="font:italic bold 22px Georgia,serif">A sea of clouds</text>
 <text x="735" y="32" text-anchor="end">{{summary}}</text>
 {{grid}}
 <g transform="translate(850 204)">
-<ellipse rx="72" ry="6" fill="#504580" opacity=".22"/>
-<image x="-100" y="-195" width="200" height="200" xlink:href="data:image/png;base64,{{whale-rice}}"/>
+<image x="-100" y="-195" width="200" height="200" xlink:href="data:image/png;base64,{{whale-nap}}"/>
 </g>
 </g>
 </svg>

@@ -45,7 +45,7 @@ def render(html):
     result = template.replace("{{grid}}", "\n".join(grid)).replace(
         "{{summary}}", f"{start:%d %b %Y} – {end:%d %b %Y}  ·  {active} active days")
     # GitHub displays an SVG as an isolated image, so embed its two layers.
-    for layer in ("lake", "whale-rice"):
+    for layer in ("clouds", "whale-nap"):
         data = Path(__file__).with_name(layer + ".png").read_bytes()
         result = result.replace("{{" + layer + "}}", b64encode(data).decode("ascii"))
     ElementTree.fromstring(result)

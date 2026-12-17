@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/trio-midnight.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/trio-dawn.png">
-  <img src="./assets/trio-dawn.png" width="100%" alt="Shao Siming, Whale-chan, and Uesugi Erii sitting together by the lake">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/trio-midnight.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/trio-dawn.svg">
+  <img src="./assets/trio-dawn.svg" width="100%" alt="Shao Siming, Whale-chan, and Uesugi Erii sitting together by the lake">
 </picture>
 
 <p align="center">

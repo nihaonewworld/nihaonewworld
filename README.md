@@ -41,4 +41,10 @@ I like the quiet shots in anime where all you hear is grass rustling in the wind
   </p>
 </details>
 
+<details>
+  <summary>🌊 A quiet moment by the lake</summary>
+
+  <img src="./preview/lake.svg" width="100%" alt="Ripples catch the sunrise in light mode and moonlight under a starry sky in dark mode." />
+</details>
+
 <sub>Character reference · <a href="https://github.com/Neko3000/deepseek-whalechan">DeepSeek Whale-chan</a></sub>

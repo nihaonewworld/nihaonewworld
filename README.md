@@ -5,8 +5,7 @@
 </picture>
 
 <p align="center">
-  <img src="./assets/greeting.svg" width="100%" alt="Hello, new world." /><br />
-  <sub>你好，新世界。</sub>
+  <img src="./assets/greeting.svg" width="100%" alt="你好 new world" />
 </p>
 
 Hi, I'm **Qiang Cao**. I write code to make sense of biology.
@@ -39,12 +38,6 @@ I like the quiet shots in anime where all you hear is grass rustling in the wind
     <em>It’s a big world. I’d like to see a little more of it today.<br />
     Let’s bring the little yellow duck along.</em>
   </p>
-</details>
-
-<details>
-  <summary>🌊 A quiet moment by the lake</summary>
-
-  <img src="./preview/lake.svg" width="100%" alt="Ripples catch the sunrise in light mode and moonlight under a starry sky in dark mode." />
 </details>
 
 <sub>Character reference · <a href="https://github.com/Neko3000/deepseek-whalechan">DeepSeek Whale-chan</a></sub>
